@@ -113,7 +113,7 @@
         <p><strong>Tad Yuang</strong> &mdash; Really big one, got lucky with the sunshine and the rainbow &hellip; I like this pic of the lady jumping off the rock, she just had a bunch of pictures taken of herself there.</p>
 
         <figure class="post-photo">
-          <img src="https://images.todayswaves.com/laos/pakse/yuang3.JPEG" alt="A rainbow near a coffee plantation" loading="lazy" />
+          <img src="https://images.todayswaves.com/laos/pakse/yuang3.JPEG" alt="A woman jumping off a rock at Tad Yuang" loading="lazy" />
         </figure>
 
         <div class="video-embed">
@@ -351,7 +351,7 @@
       track.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
       track.addEventListener('touchend', e => { const diff = startX - e.changedTouches[0].clientX; if (Math.abs(diff) > 40) go(diff > 0 ? current + 1 : current - 1); });
     }
-    ['ss1','ss2','ss3','ss4','ss5'].forEach(initSlideshow);
+    ['ss1','ss3','ss4','ss5'].forEach(initSlideshow);
 
     function initVideoSlideshow(id, videoIds, label) {
       let current = 0;
